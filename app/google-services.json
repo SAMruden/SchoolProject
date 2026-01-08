@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "899758228828",
+    "project_id": "presenceit2day",
+    "storage_bucket": "presenceit2day.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:899758228828:android:8794d83a8b06f2f579ed99",
+        "android_client_info": {
+          "package_name": "com.example.presenceit2day"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOvazOvqefHfYQwxvFTXAGXHyjyiEAcWU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
